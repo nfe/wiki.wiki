@@ -4,7 +4,7 @@
 ### Cidades
 
 #### v1.00
-- Rio de Janeiro - RJ
+- Rio de Janeiro - RJ (Possui Alterações)
 
 #### v2.01
 - Vitoria - ES
