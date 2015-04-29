@@ -26,7 +26,7 @@ We have a service that can provide informations about an address based on postal
 }
 ```
 
-### The Fields Explained
+#### The Fields Explained
 
 - `postalCode` Is what call as **CEP** (Codigo de Endereçamento Postal). This field has the same concept as **Zip Code** in other countries.
 
