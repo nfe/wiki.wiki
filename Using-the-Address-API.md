@@ -4,7 +4,11 @@ We have a service that can provide informations about an address based on postal
 
 ## Get an Address by Postal Code
 #### The Request:
-`http://open.nfe.io:80/v1/addresses/<postal-code-here>?api_key=<api-key-here>`
+
+```coffeescript
+# GET Method
+http://open.nfe.io:80/v1/addresses/<postal-code-here>?api_key=<api-key-here>
+```
 
 
 #### The return data (JSON):
