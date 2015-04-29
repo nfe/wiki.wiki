@@ -2,6 +2,7 @@
 
 We have a service that can provide informations about an address based on postal code. If you already have an account on [NFe.io](http://nfe.io), you can use the same `API Key` provided for its API. All methods can be find in the [Swagger](http://open.nfe.io/swagger/ui/index.html).
 
+## Get an Address by Postal Code
 #### The Request:
 `http://open.nfe.io:80/v1/addresses/<postal-code-here>?api_key=<api-key-here>`
 
