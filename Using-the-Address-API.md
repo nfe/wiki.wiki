@@ -1,6 +1,6 @@
 # Using the Address API
 
-We have a service that can provide informations about an address based on postal code. If you already have an account on [NFe.io](http://nfe.io), you can use the same `API Key` provided for its API. All methods can be find in the [Swagger](http://open.nfe.io/swagger/ui/index.html).
+We have a service that can provide informations about an address based on postal code. If you already have an account on [NFe.io](http://nfe.io), you can use the same `API Key` provided for its API. All methods can be found in the [Swagger](http://open.nfe.io/swagger/ui/index.html).
 
 ## Get an Address by Postal Code
 #### The Request:
