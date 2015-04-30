@@ -16,7 +16,7 @@ It's a federal contribution tax, based on gross revenues of business sales.
 
 ### CSLL: Contribuição Social sobre o Lucro Líquido
 It is one of the contributions destined to finance the Brazilian social security system and its payment is required from every legal person resident in Brazil. Any corporation that is incorporated in the country must contribute.
-> Translation: Social Contribution on Net Profits
+> Translation: **Social Contribution on Net Profits**
 
 ### INSS: Instituto Nacional do Seguro Social
 This is an independent body linked to the Social Security Ministry.
