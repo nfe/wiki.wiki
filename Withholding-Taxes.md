@@ -1,5 +1,3 @@
-# Withholding Taxes
-
 A Withholding Tax, also called a retention tax, is a government requirement for the payer of an item of income to withhold or deduct tax from the payment, and pay that tax to the government. In most jurisdictions, withholding tax applies to employment income.
 
 ### IR: Imposto de Renda
