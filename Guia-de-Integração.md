@@ -1,4 +1,4 @@
-Para facilitar a integração do seu sistema com o [NFe.io](http://nfe.io), foi lançado em Abril de 2015 o nosso ambiente de testes. Agora você pode fazer a implementação normalmente **sem a necessidade do certificado digital** e testar as chamadas da nossa **API** como se estivesse emitindo notas fiscais reais, e quando quiser, basta fazer a mudança do ambiente no painel da sua empresa.
+Para facilitar a integração do seu sistema com o [NFe.io](http://nfe.io), foi lançado em Abril de 2015 o nosso ambiente de testes. Agora você pode fazer a implementação normalmente **sem a necessidade do certificado digital** e testar as chamadas da nossa **API** como se estivesse emitindo notas fiscais reais. E quando quiser, basta fazer a **mudança do ambiente** no painel da sua empresa.
 
 ####  Ambiente de Testes 
 ![](http://drive.google.com/uc?export=view&id=0B1IM8-JGrWtTWjFDNVRYMUlfNkk)
