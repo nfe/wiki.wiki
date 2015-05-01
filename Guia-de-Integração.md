@@ -3,7 +3,7 @@ Para facilitar a integração do seu sistema com o [NFe.io](http://nfe.io), foi 
 ####  Ambiente de Testes 
 ![](http://drive.google.com/uc?export=view&id=0B1IM8-JGrWtTWjFDNVRYMUlfNkk)
 
-Toda vez que uma nota fiscal é emitida no [NFe.io](http://nfe.io), o seu cliente recebe um e-mail com os arquivos PDF e XML referentes a essa nota fiscal. No ambiente de testes, como não estamos emitindo nenhuma nota real, você pode utilizar o seu e-mail para entender melhor o fluxo.
+Toda vez que uma nota fiscal é emitida no [NFe.io](http://nfe.io), o seu cliente recebe um e-mail com os arquivos PDF e XML referentes a essa nota fiscal. No ambiente de testes, como não estamos emitindo nenhuma nota real, você pode utilizar o seu e-mail para entender melhor o fluxo. Você receberá o nosso PDF e XML em alguns instantes depois da requisição.
 
 ##### Exemplo JSON
 ```javascript
