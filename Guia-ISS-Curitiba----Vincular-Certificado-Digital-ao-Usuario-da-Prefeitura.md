@@ -6,7 +6,7 @@ Acesse https://isscuritiba.curitiba.pr.gov.br/iss/Principal/frmVincularCertifica
 Em seguida, acesse https://isscuritiba.curitiba.pr.gov.br/iss e faça o login normalmente. Acesse pelo menu **Contribuinte -> Certificado Digital -> Vincular**. O sistema irá perguntar se você deseja vincular o certificado ao seu login, clique em **Sim**. Caso tenha vinculado o certificado com sucesso, aparecerá uma mensagem de confirmação.
 > Importante: **Não esqueça de liberar os pop-ups do navegador**
 
-Feche a janela atual e entre novamente em https://isscuritiba.curitiba.pr.gov.br/iss. Dessa vez, tenta fazer o login utilizando o botão **Logar com certificado**. Caso você consiga, seu certificado foi vinculado com sucesso.
+Feche a janela atual e entre novamente em https://isscuritiba.curitiba.pr.gov.br/iss. Dessa vez, tenta fazer o login utilizando o botão **Logar com certificado**. Caso você consiga, seu certificado foi vinculado com sucesso e você já está pronto para emitir NFSe pelo NFe.io
 
 
 
