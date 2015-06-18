@@ -1,4 +1,4 @@
-# Guia de Curitiba
+# Guia ISS Curitiba - Vincular Certificado Digital ao Usuario da Prefeitura
  
 Para a emissão de NFSe em Curitiba, é necessário vincular o seu certificado digital ao painel do seu usuário da prefeitura.
 > Importante: **Utilize Internet Explorer na versão 9 ou inferior.**
