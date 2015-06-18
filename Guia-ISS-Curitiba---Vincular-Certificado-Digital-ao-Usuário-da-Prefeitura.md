@@ -1,5 +1,5 @@
 Para a emissão de NFSe em Curitiba, é necessário vincular o seu certificado digital ao painel do seu usuário da prefeitura.
-> Importante: **Utilize Internet Explorer na versão 9 ou inferior.**
+> Importante: Utilize **Internet Explorer na versão 9 ou inferior.**
 
 Acesse https://isscuritiba.curitiba.pr.gov.br/iss/Principal/frmVincularCertificadoDigital.aspx e selecione o certificado digital da sua empresa. Você irá se deparar com a mensagem: **Você não está mais logado ao site. Possivelmente a sua sessão expirou.**
 
