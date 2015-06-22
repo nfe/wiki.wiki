@@ -27,7 +27,7 @@ Toda vez que uma nota fiscal é emitida no [NFe.io](http://nfe.io), o seu client
   },
   "cityServiceCode": "2798",
   "description": "Construção de WebSite e Serviço de Hospedagem",
-  "servicesAmount": 2000.00
+  "servicesAmount": 0.01
 }
 ```
 
